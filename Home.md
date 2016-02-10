@@ -1,1 +1,3 @@
-Welcome to the spreedbox wiki!
+## Welcome to the Spreedbox wiki!
+
+- [[Getting Started]]
