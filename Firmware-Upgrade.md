@@ -1,6 +1,8 @@
 # Upgrade Spreedbox Firmware
 
-The Spreedbox firmware is released as compressed disk image. Download the firmware file and place it into some directory.
+The Spreedbox firmware is released as compressed disk image. Download the firmware file and place it into some directory. 
+
+**All data and configuration is lost when you flash the firmware**.
 
 ## Verify firmware integrity
 
@@ -42,7 +44,7 @@ Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia
   ```bash
   diskutil unmount /dev/diskX
   ```
-  Replace diskX with whatever number you found in the step before.
+  Replace the X with whatever number you found in the step before.
   
 1. Write the firmware image to the SD card:
 
