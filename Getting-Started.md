@@ -1,5 +1,3 @@
-# Getting Started with your Spreedbox
-
 ## Setting up
 
 To setup the Spreedbox a network connection is required. The Spreedbox has integrated Ethernet which is configured to use DHCP by default and tries to register as host `spreedbox` in the network.
