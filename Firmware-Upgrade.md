@@ -1,5 +1,3 @@
-# Upgrade Spreedbox Firmware
-
 The Spreedbox firmware is released as compressed disk image. Download the firmware file and place it into some directory. 
 
 **All data and configuration is lost when you flash the firmware**.
