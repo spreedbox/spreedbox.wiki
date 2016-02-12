@@ -2,7 +2,7 @@
 
 The Spreedbox is based on Ubuntu Linux 14.04 (trusty) with armhf architecture. It uses the upstream Ubuntu ports repository from ports.ubuntu.com and the Spreedbox specific deb.devices.struktur.de repository. Both repositories are signed and validated automatically by the Spreedbox.
 
-## Manual upgrade via SSH
+## Manual update via SSH
 
 The Spreedbox provides a SSH server which can be used to upgrade the Spreedbox software from the repositories. The default SSH user is name is `spreedbox` with password `spreedbox`.
 
