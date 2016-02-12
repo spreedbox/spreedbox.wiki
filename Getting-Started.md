@@ -18,7 +18,7 @@ Every time the Spreedbox has no Ethernet link and no other network connection ca
 
 To start the Spreedbox, just connect it to power with the power supply. The Spreedbox LEDs will start flashing red after about 20 seconds indicating that the Spreedbox is preparing itself. 
 
-On first boot, the Spreedbox will automatically resize the storage to use the full size of the SDCard and generate keys/certificates for the various encrypted services, including a self-signed TLS certificate and the SSH server keys. As it takes a while to do all this the first boot takes a little longer.
+On first boot, the Spreedbox will automatically resize the storage to use the full size of the SD card and generate keys/certificates for the various encrypted services, including a self-signed TLS certificate and the SSH server keys. As it takes a while to do all this the first boot takes a little longer.
 
 When finished preparing, the Spreedbox LEDs will be a steady light blue (the Spreed.ME color). This LED state is the normal operation default state and your Spreedbox will usually show this color.
 
@@ -95,4 +95,4 @@ In case that you chose DHCP to configure the Spreedbox, the hostname will be use
 
 In case that you have lost access to the Spreedbox because of a no longer working network configuration, remember that after 1 minute the Spreedbox will launch a Wi-Fi hotspot.
 
-If that does not help, remove the SDCard from the Spreedbox and plug it into your computer. On the first partition, create a file `reset-network-configuration` (It is a partition with Windows VFAT file system). When the Spreedbox detects that file on boot, it will automatically reset the network configuration to the defaults and then remove the file.
+If that does not help, remove the SD card from the Spreedbox and plug it into your computer. On the first partition, create a file `reset-network-configuration` (It is a partition with Windows VFAT file system). When the Spreedbox detects that file on boot, it will automatically reset the network configuration to the defaults and then remove the file.
