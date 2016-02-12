@@ -18,6 +18,6 @@ Remove the SD card from the Spreedbox and create a file `reset-network-configura
 
 The Spreedbox uses port 443/tcp for the main Owncloud user interface. In addition a setup user interface is running on port 8000/tcp. The SSH server is running on port 22/tcp.
 
-## How can i upgrade the Spreedbox Software?
+## How can i upgrade the Spreedbox software?
 
 See the intructions at [[Software Update]] or [[Firmware Upgrade]].
