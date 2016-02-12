@@ -2,9 +2,9 @@
 
 ## Setting up
 
-To setup the Spreedbox a network connection is required. The Spreedbox has integrated Ethernet which is configured to use DHCP by default and try to register as host `spreedbox` in your network.
+To setup the Spreedbox a network connection is required. The Spreedbox has integrated Ethernet which is configured to use DHCP by default and tries to register as host `spreedbox` in the network.
 
-Every time the Spreedbox is not connected to Ethernet and no other network configuration can be established after one minute, the Spreedbox will automatically start an encrypted Wi-Fi hotspot with the SSID `spreedbox`. See <a href="#wifi">Setup with Wi-Fi</a> for details.
+Every time the Spreedbox has no Ethernet link and no other network connection can be established after 1 minute, the Spreedbox will automatically start an encrypted Wi-Fi hotspot with the SSID `spreedbox`. See <a href="#wifi">Setup with Wi-Fi</a> for details.
 
 <a name="quickstart"></a>
 ## Quick start
@@ -18,16 +18,16 @@ Every time the Spreedbox is not connected to Ethernet and no other network confi
 <a name="starting"></a>
 ## Starting the Spreedbox
 
-To start the Spreedbox, just connect it to power using the power supply shipped together with the Spreedbox. The Spreedbox LEDs will start flashing red after about 20 seconds which indicates that the Spreedbox is preparing itself. 
+To start the Spreedbox, just connect it to power with the power supply. The Spreedbox LEDs will start flashing red after about 20 seconds indicating that the Spreedbox is preparing itself. 
 
-On first boot, the Spreedbox will automatically generate keys and certificates for the various encrypted services. This includes a self-signed TLS certificate and the SSH server keys. First boot might take a while. 
+On first boot, the Spreedbox will automatically resize the storage to use the full size of the SDCard and generate keys/certificates for the various encrypted services, including a self-signed TLS certificate and the SSH server keys. As it takes a while to do all this the first boot takes a little longer.
 
 When finished preparing, the Spreedbox LEDs will be a steady light blue (the Spreed.ME color). This LED state is the normal operation default state and your Spreedbox will usually show this color.
 
 <a name="lan"></a>
 ### Setup with LAN
 
-After having plugged in a network cable into the Ethernet connector of the Spreedbox, DHCP will be used to obtain the network configuration. The MAC address of the Spreedbox is printed on the label which was shipped together with the Spreedbox. The Spreedbox will try to register itself as `spreedbox` in the network. So either use this name to connect or check your router for the IP address that was given to the Spreedbox. All further steps assume that the Spreedbox is reachable as `spreedbox` in the local network. If not, replace the hostname with the IP address as given by your router in the examples below.
+After having plugged in a network cable into the Ethernet connector of the Spreedbox, DHCP will be used to automatically obtain the network configuration. The Spreedbox will try to register itself as `spreedbox` in the network. So either use this name to connect, or check your router for the IP address that was given to the Spreedbox. To help identify your Spreedbox in the network, the Ethernet MAC address is printed on the label which was shipped together with your Spreedbox. All further steps assume that the Spreedbox is reachable as `spreedbox` in the local network. If not, replace the hostname with the IP address as given by your router.
 
 To continue setting up your Spreedbox, you need a web browser. Either use a PC or a smartphone. Make sure this device is in the same network as your Spreedbox and open up the web address [https://spreedbox/](https://spreedbox/). This will show the Owncloud sign-in page where you will have to create the initial administrator user account. Enter a username and password of your choice and the basic Spreedbox setup is done.
 
@@ -39,16 +39,16 @@ To continue setting up your Spreedbox, you need a web browser. Either use a PC o
 Note: **Setup with Wi-Fi is currently beta. If you have problems, try to setup with LAN and update the Spreedbox software.**
 
 In case you cannot set up the Spreedbox with Ethernet, the Spreedbox
-will automatically start a Wi-Fi hotspot after one minute if no network link can be detected. This Wi-Fi hotspot can only be used to complete and change the Spreedbox network configuration.
+will automatically start a Wi-Fi hotspot after 1 minute without a network connection. This Wi-Fi hotspot can only be used to complete and change the Spreedbox network configuration by having the Spreedbox join into your Wi-Fi network.
 
 The Wi-Fi hotspot is using WPA2 encryption with a pre-shared key (WPA2 personal). The Wireless Password is device dependend and printed on the label which is shipped with your Spreedbox.
 
-Join the Wi-Fi with a device with a web browser (eg. PC or Smartphone) and access the Spreedbox Setup web interface at [http://spreedbox:8000/](http://spreedbox:8000). Continue with <a href="#change-network-configuration">Change network configuration</a>.
+Now join the Spreedbox Wi-Fi with a PC or Smartphone and access the Spreedbox Setup web interface at [http://spreedbox:8000/](http://spreedbox:8000) with a web browser. Continue with <a href="#change-network-configuration">Change network configuration</a>.
 
 <a name="change-network-configuration"></a>
 ### Change network configuration
 
-To modify the Spreedbox configuration, a setup web interface is available on [http://spreedbox:8000/](http://spreedbox.8000). It will automatically start a setup wizard to configure the Spreedbox. 
+To modify the Spreedbox configuration, a setup web interface is available on [http://spreedbox:8000/](http://spreedbox.8000). It will automatically start the setup wizard to configure the Spreedbox. 
 
 [[images/setup-wizard-start.png]]
 
@@ -60,13 +60,13 @@ The name of your Spreedbox is the name how it is reachable in the network.
 
 #### Network connection
 
-You have to choose what kind of network connection you want to use with your Spreedbox. If the USB Wi-Fi adapter is plugged in you can have the Spreedbox join any Wi-Fi you want. Otherwise only the Ethernet option is available. 
+You have to choose what kind of network connection you want to use with your Spreedbox. If the Wi-Fi adapter is plugged in, you can have the Spreedbox join your Wi-Fi network. Otherwise only the Ethernet option is available. 
 
 [[images/setup-wizard-network-connection.png]]
 
 #### Wi-Fi
 
-If you have selected a Wi-Fi interface to configure, the Spreedbox will automatically scan for available Wi-Fi networks and show a list. Select the Wi-Fi network to join and enter the required credentials.
+If you have selected the Wi-Fi interface, the Spreedbox will automatically scan for available Wi-Fi networks and show the list. Select the Wi-Fi network to join and enter the required credentials. If your Wi-Fi network is not in the list, try to join a hidden Wi-Fi and enter details of your Wi-Fi network.
 
 [[images/setup-wizard-network-wifi.png]]
 
@@ -78,11 +78,11 @@ The Spreedbox can use automatic configuration via DHCP (default) or a static net
 
 #### Overview
 
-Before applying the new settings, the Spreedbox Setup web interface will show a overview where you can double check the settings. Fear not, the Spreedbox does check the settings and revert them incase they do not work after 1 minute. At your option you can disable this safety check as well.
+Before applying the new settings, the Spreedbox Setup web interface will show a overview where you can double check the settings. Fear not, the Spreedbox does check the settings and revert them incase they do not work after 1 minute. At your option you can disable this safety check.
 
 [[images/setup-wizard-save-overview.png]]
 
-Once you hit the Save button, the configuration is applied and a counter will show up while the validation is in progress. If everything goes all right, a success page will show.
+Once you hit the Save button, the configuration is applied and a counter will show up while the validation is in progress. If everything goes well, a success page is shown and the new configuration will be permanent.
 
 [[images/setup-wizard-graceful-start.png]]
 
@@ -95,13 +95,6 @@ In case that you chose DHCP to configure the Spreedbox, the hostname will be use
 <a name="reset-network-configuration"></a>
 ### Reset Spreedbox network configuration
 
-In case that you have lost access to the Spreedbox because of a no longer working network configuration, remember that after one minute the Spreedbox will launch a Wi-Fi hotspot.
+In case that you have lost access to the Spreedbox because of a no longer working network configuration, remember that after 1 minute the Spreedbox will launch a Wi-Fi hotspot.
 
-If that does not help, remove the SD-Card from the Spreedbox and plug it into your computer. On the first partition, create a file `reset-network-configuration` (It is a partition with Windows vfat file system). When the Spreedbox detects that file on boot, it will automatically reset the network configuration to the defaults and then remove the file.
-
-
-
-
-
-
-
+If that does not help, remove the SDCard from the Spreedbox and plug it into your computer. On the first partition, create a file `reset-network-configuration` (It is a partition with Windows VFAT file system). When the Spreedbox detects that file on boot, it will automatically reset the network configuration to the defaults and then remove the file.
