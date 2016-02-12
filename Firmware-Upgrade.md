@@ -12,7 +12,7 @@ After you have downloaded the firmware file, you can check its integrity with `s
 Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia.org/wiki/Xz) format. Thus the image needs to be extracted before it can be flashed. Use [7-Zip](http://www.7-zip.org/download.html) on Windows, [The Unarchiver](https://itunes.apple.com/app/the-unarchiver/id425424353?mt=12&ls=1) on Mac OS and `unxz` on Linux.
 
 <a name="flash-windows"></a>
-## Flashing the SD card using Windows
+## Flash the SD card using Windows
 
 1. Download the firmware disk image.
 1. Extract the image (so you have `spreedbox-trusty-armhf.img`). See <a href="#extract">extract firmware image</a> for details.
@@ -26,7 +26,7 @@ Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia
 1. Now you are read to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
 
 <a name="flash-macos"></a>
-## Flashing SD card using Mac OS
+## Flash SD card using Mac OS
 
 1. Download the firmware disk image.
 1. Extract the image (so you have `spreedbox-trusty-armhf.img`). See <a href="#extract">extract firmware image</a> for details.
@@ -60,7 +60,8 @@ Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia
   
 There can be many problems with Mac OS when trying to flash disk images. If there are problems please check other ways to flash disk images on Mac OS by follwing one of the many methods described [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md). 
 
-## Flashing SD card using Linux
+<a name="flash-linux"></a>
+## Flash SD card using Linux
 
 1. Download the firmware disk image.
 1. Plug in the SD card into your computer.
