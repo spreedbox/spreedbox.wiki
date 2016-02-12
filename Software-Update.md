@@ -1,5 +1,3 @@
-# Software Update
-
 The Spreedbox is based on Ubuntu Linux 14.04 (trusty) with armhf architecture. It uses the upstream Ubuntu ports repository from ports.ubuntu.com and the Spreedbox specific deb.devices.struktur.de repository. Both repositories are signed and validated automatically by the Spreedbox.
 
 ## Manual update via SSH
