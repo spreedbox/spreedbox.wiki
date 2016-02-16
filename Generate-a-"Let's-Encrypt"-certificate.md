@@ -9,8 +9,8 @@ should be fine to use.
 
 ## Prerequisites
 
-Make sure the hostname resolves to the ip address of your Spreedbox and that
-the ports `80` (http) and `443` (https) get routed to the Spreedbox. This is
+Make sure the hostname resolves to the IP address of your Spreedbox and that
+the ports `80` (http) and `443` (https) are forwarded to your Spreedbox. This is
 also a good time to make sure the hostname is added to the list of trusted
 domains in `/etc/owncloud/additional_trusted_domains.conf`.
 See [[Connect from the Internet]] for further information.
@@ -51,8 +51,8 @@ private keys are generated.
      * Reloading nginx configuration nginx                             [ OK ]
      + Done!
 
-The generated certificates are stored in `/etc/nginx/certs/<domain>` and get
-refreshed automatically.
+The generated certificates are stored in `/etc/nginx/certs/<domain>` and are
+renewed automatically when required.
 
 You should now be able to access your Spreedbox at `https://<domain>` with a 
 fully valid SSL certificate without any browser security warning.
