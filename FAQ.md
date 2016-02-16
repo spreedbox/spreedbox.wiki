@@ -18,7 +18,11 @@ The Spreedbox uses port 443/tcp for the main ownCloud user interface. In additio
 
 ## How can I upgrade the Spreedbox software?
 
-See the intructions at [[Software Update]] or [[Firmware Upgrade]].
+See the instructions at [[Software Update]] or [[Firmware Upgrade]].
+
+## How can I access the Spreedbox from the internet?
+
+See the instructions at [[Connect to the internet]] for further details.
 
 ## Why do I get a certificate warning when accessing the Spreedbox?
 
