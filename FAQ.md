@@ -26,4 +26,4 @@ To access the Spreedbox from the Internet and to meet up or share files with ext
 
 ## Why do I get a certificate warning when accessing the Spreedbox?
 
-The Spreedbox uses a self-signed certificate by default, which needs to be manually trusted in the browser. For production use, we recommend to get a hostname that can be reached from the Internet (e.g. by using a dynamic DNS provider) and then [[generate a "Let's Encrypt" certificate]] that is automatically trusted by all browsers. Of course you can also use your own key and certificate in `/etc/nginx/certs`.
+The Spreedbox automatically created a self-signed SSL certificate on first boot. This certificate is unknown to your browser and thus is not automatically trusted. You can either trust the generated certificate or create and install a certificate signed by a third party trusted CA. We recommend to get a hostname that can be reached from the Internet (e.g. by using a dynamic DNS provider) and then [[generate a "Let's Encrypt" certificate]] which is automatically trusted by all browsers. The certificate, key and chain for the Spreedbox SSL certificate is found in the `/etc/nginx/certs` folder.
