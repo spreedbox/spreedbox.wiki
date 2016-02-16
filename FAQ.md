@@ -19,3 +19,7 @@ The Spreedbox uses port 443/tcp for the main ownCloud user interface. In additio
 ## How can I upgrade the Spreedbox software?
 
 See the intructions at [[Software Update]] or [[Firmware Upgrade]].
+
+## Why do I get a certificate warning when accessing the Spreedbox?
+
+The Spreedbox uses a self-signed certificate by default, which needs to be manually trusted in the browser. For production use, we recomment getting a hostname that can be reached from the internet (e.g. from some dynamic dns provider) and then [[generate a "Let's Encrypt" certificate]] that is automatically trusted by all browsers.
