@@ -12,7 +12,7 @@ mapping.
 ## Setup port forwarding
 
 If the Spreedbox is not connected directly to the internet, the router and/or
-firewall must be configured to forward ports 80 (http) and 443 (https) to the
+firewall must be configured to forward ports `80` (http) and `443` (https) to the
 internal IP of the Spreedbox.
 
 
