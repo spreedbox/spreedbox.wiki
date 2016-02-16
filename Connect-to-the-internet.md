@@ -1,4 +1,4 @@
-For the Spreedbox to be reachable from the internet, a public hostname is
+For the Spreedbox to be reachable from the Internet, a public hostname is
 required. If you have a static IP address, you can register a domain and have
 it point to your IP. Otherwise a dynamic DNS provider can be used to register
 a subdomain that gets updated to resolve to the the currently active IP.
@@ -8,13 +8,11 @@ further details on how to set this up. Depending on the DNS provider, it could
 be necessary to regularly execute some command to update the hostname to IP
 mapping.
 
-
 ## Setup port forwarding
 
-If the Spreedbox is not connected directly to the internet, the router and/or
+If the Spreedbox is not connected directly to the Internet, the router and/or
 firewall must be configured to forward ports `80` (http) and `443` (https) to the
 internal IP of the Spreedbox.
-
 
 ## Trusted domains configuration
 
@@ -26,6 +24,5 @@ ignored.
 
 Run `spreedbox-update-trusted-domains` after the file has been modified.
 
-
-You should now be able to access your Spreedbox from the internet. To get rid
+You should now be able to access your Spreedbox from the Internet. To get rid
 of the certificate warning in the browser, you should [[generate a "Let's Encrypt" certificate]].
