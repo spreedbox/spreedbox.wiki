@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## What is the default SSH username and password?
 
 The default SSH username is `spreedbox` with password `spreedbox`.
