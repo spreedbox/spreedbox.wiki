@@ -14,6 +14,8 @@ Make sure the hostname resolves to the ip address of your Spreedbox and that
 the ports `80` (http) and `443` (https) get routed to the Spreedbox. This is
 also a good time to make sure the hostname is added to the list of trusted
 domains in `/etc/owncloud/additional_trusted_domains.conf`.
+See [[connect to the internet]] for further information.
+
 
 
 ## Request certificate
