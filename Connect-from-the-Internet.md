@@ -3,10 +3,10 @@ required. If you have a static IP address, you can register a domain and have
 it point to your IP. Otherwise a dynamic DNS provider can be used to register
 a subdomain that gets updated to resolve to the the currently active IP.
 
-Some routers support dynamic DNS providers natively, see the documentation for
-further details on how to set this up. Depending on the DNS provider, it could
-be necessary to regularly execute some command to update the hostname to IP
-mapping.
+Some routers support dynamic DNS providers natively, see the documentation or
+web interface of your Internet router to set this up. The Spreedbox can also do 
+this directly. Follow the [Dynamic DNS Howto for Ubuntu](https://help.ubuntu.com/community/DynamicDNS)
+to set this up.
 
 ## Setup port forwarding
 
