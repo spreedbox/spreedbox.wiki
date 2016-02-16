@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
-* [[Connect to the internet]]
+* [[Connect from the Internet]]
 * [[Generate a "Let's Encrypt" certificate]]
 * [[Software Update]]
 * [[Firmware Upgrade]]
