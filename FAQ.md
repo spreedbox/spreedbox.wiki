@@ -20,10 +20,10 @@ The Spreedbox uses port 443/tcp for the main ownCloud user interface. In additio
 
 See the instructions at [[Software Update]] or [[Firmware Upgrade]].
 
-## How can I access the Spreedbox from the internet?
+## How can I access the Spreedbox from the Internet?
 
-See the instructions at [[Connect to the internet]] for further details.
+To access the Spreedbox from the Internet and to meet up or share files with external users, forward port 443/tcp and port 80/tcp from your Internet router to the Spreedbox. See [[Connect from the Internet]] for instructions.
 
 ## Why do I get a certificate warning when accessing the Spreedbox?
 
-The Spreedbox uses a self-signed certificate by default, which needs to be manually trusted in the browser. For production use, we recomment getting a hostname that can be reached from the internet (e.g. from some dynamic dns provider) and then [[generate a "Let's Encrypt" certificate]] that is automatically trusted by all browsers.
+The Spreedbox uses a self-signed certificate by default, which needs to be manually trusted in the browser. For production use, we recommend to gget hostname that can be reached from the Internet (e.g. from by using a dynamic DNS provider) and then [[generate a "Let's Encrypt" certificate]] that is automatically trusted by all browsers. Of course you can also use your own key and certificate in `/etc/nginx/certs`.
