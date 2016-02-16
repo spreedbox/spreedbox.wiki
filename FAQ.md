@@ -8,6 +8,10 @@ The default configuration uses DHCP for Ethernet. So the IP address is assigned 
 
 When the Spreedbox has no network connection, it starts a Wi-Fi hotspot where the hostname is also `spreedbox` with IP `192.168.43.1`.
 
+## How can the Spreedbox network configuration be changed?
+
+We recommend to follow the [[Getting-Started]] instructions for setting up the network details.
+
 ## How can I reset the network configuration?
 
 Remove the SD card from the Spreedbox and create a file `reset-network-configuration` on the first partition of the Spreedbox SD card (Windows VFAT file system). Then boot the Spreedbox with that file in place and it will automatically reset the network configuration to the factory defaults (Ethernet will use DHCP).
