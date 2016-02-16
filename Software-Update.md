@@ -12,6 +12,6 @@ The following commands work on Mac OS and Linux. For Windows please use a SSH cl
 ~$ sudo apt-get -y dist-upgrade
 ```
 
-This updates the software catalog and then applies all available upgrade. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer.
+This updates the software catalog and then applies all available upgrades. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer.
 
 After the upgrade has completed it is a good idea to reboot the Spreedbox with `sudo reboot` command.
