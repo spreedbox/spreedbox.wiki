@@ -4,7 +4,7 @@ The Spreedbox firmware is released as compressed disk image. Download the firmwa
 
 ## Verify firmware integrity
 
-After you have downloaded the firmware file, you can check its integrity with `sha256sum` (Mac OS and Linux). At the same location where you downloaded the image, there should be a file `SHA256SUMS` which contains the correct check sum of the disk image. Generate the checksum of your downloaded disk image with the `sha256sum` command. If you use Windows, you can get a `sha256sum` utility from [here](http://www.labtestproject.com/files/win/sha256sum/sha256sum.exe).
+After you have downloaded the firmware file, you can check its integrity with `sha256sum` (Mac OS and Linux). At the same location where you downloaded the image, there should be a file `SHA256SUMS` which contains the correct checksum of the disk image. Generate the checksum of your downloaded disk image with the `sha256sum` command. If you use Windows, you can get a `sha256sum` utility from [here](http://www.labtestproject.com/files/win/sha256sum/sha256sum.exe).
 
 <a name="extract"></a>
 ## Extract firmware image
@@ -23,7 +23,7 @@ Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia
 1. Select the drive letter of the SD card. **Be careful to select the correct drive - if you select the wrong one you destroy the data on your computer's hard disk.**
 1. Click write and wait until completed.
 1. Eject the SD card.
-1. Now you are read to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
+1. Now you are ready to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
 
 <a name="flash-macos"></a>
 ## Flash SD card using Mac OS
@@ -50,23 +50,23 @@ Firmware images for the Spreedbox are compressed with [.xz](https://en.wikipedia
   sudo dd if=spreedbox-trusty-armhf.img bs=1m of=/dev/rdisk<number from above>
   ```
   
-  If this complaints with `dd: invalid number '1m'`  you have another
+  If this complains with `dd: invalid number '1m'`  you have another
   version of dd installed and need to use `1M`.
   
   This will take a while. You can check the progress by pressing **Ctrl+T**.
 
 1. Eject the SD card.
-1. Now you are read to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
+1. Now you are ready to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
   
-There can be many problems with Mac OS when trying to flash disk images. If there are problems please check other ways to flash disk images on Mac OS by follwing one of the many methods described [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md). 
+There can be many problems with Mac OS when trying to flash disk images. If there are problems, please check other ways to flash disk images on Mac OS by following one of the many methods described [here](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md). 
 
 <a name="flash-linux"></a>
 ## Flash SD card using Linux
 
 1. Download the firmware disk image.
 1. Plug in the SD card into your computer.
-1. Identify the SD card device eg. by running `df -h`. The device which was not there before is your SD card. 
-1. Unmount the SD card. If the device shows more than once in the `df -h` output, unount them all:
+1. Identify the SD card device eg. by running `df -h`. The device, which was not there before is your SD card. 
+1. Unmount the SD card. If the device shows more than once in the `df -h` output, unmount them all:
 
   ```bash
   umount /dev/sdXN
@@ -85,4 +85,4 @@ There can be many problems with Mac OS when trying to flash disk images. If ther
   ```
 
 1. Eject the SD card.
-1. Now you are read to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
+1. Now you are ready to insert the SD card in the Spreedbox. Continue with [[Getting Started]].
