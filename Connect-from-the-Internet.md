@@ -1,12 +1,8 @@
-For the Spreedbox to be reachable from the Internet, a public hostname is
-required. If you have a static IP address, you can register a domain and have
-it point to your IP. Otherwise a dynamic DNS provider can be used to register
-a subdomain that gets updated to resolve to the the currently active IP.
+For the Spreedbox to be reachable from the Internet, a public hostname is required. If you have a static IP address, you can register a domain and have it point to your IP. Otherwise a dynamic DNS provider can be used to register a subdomain that gets updated to resolve to the the currently active IP.
 
-Some routers support dynamic DNS providers natively, see the documentation or
-web interface of your Internet router to set this up. The Spreedbox can also do 
-this directly. Follow the [Dynamic DNS Howto for Ubuntu](https://help.ubuntu.com/community/DynamicDNS)
-to set this up.
+## DNS or Dynamic DNS
+
+Some routers support dynamic DNS providers directly, see the documentation or web interface of your Internet router to set this up. If you want the Spreedbox to handle dynamic DNS, follow the [Dynamic DNS Howto for Ubuntu](https://help.ubuntu.com/community/DynamicDNS).
 
 ## Setup port forwarding
 
@@ -16,14 +12,11 @@ internal IP of the Spreedbox.
 
 ## Trusted domains configuration
 
-For security reasons, the Spreedbox validates the request to be addressed to a
-"trusted" domain. Internal hostnames are trusted automatically, all external
-hostname(s) must be added to the file `/etc/owncloud/additional_trusted_domains.conf`.
-Enter one hostname per line, all blank lines and lines starting with # are
-ignored.
+For security reasons, the Spreedbox allows only requests to "trusted" domains. Internal hostnames are trusted automatically, all external hostname(s) must be added to the file `/etc/owncloud/additional_trusted_domains.conf`. Enter one hostname per line, all blank lines and lines starting with # are ignored.
 
 Run `spreedbox-update-trusted-domains` every time after you have changed and saved 
 the `/etc/owncloud/additional_trusted_domains.conf` file.
 
-You should now be able to access your Spreedbox from the Internet. To get rid
-of the certificate warning in the browser, you should [[generate a "Let's Encrypt" certificate]].
+## Check access
+
+You should now be able to access your Spreedbox from the Internet using the hostname you have chosen with the DNS provider. If you use the Spreedbox automatically generated SSL certificate, your browser will show a security warning as the SSL certificate is not valid for the new hostname you have just added. You can accept the certificate warning and continue. As a next step you can [[generate a "Let's Encrypt" certificate]] to get a fully valid SSL certificate for your Spreedbox for free.
