@@ -22,7 +22,8 @@ hostname(s) must be added to the file `/etc/owncloud/additional_trusted_domains.
 Enter one hostname per line, all blank lines and lines starting with # are
 ignored.
 
-Run `spreedbox-update-trusted-domains` after the file has been modified.
+Run `spreedbox-update-trusted-domains` every time after you have changed and saved 
+the `/etc/owncloud/additional_trusted_domains.conf` file.
 
 You should now be able to access your Spreedbox from the Internet. To get rid
 of the certificate warning in the browser, you should [[generate a "Let's Encrypt" certificate]].
