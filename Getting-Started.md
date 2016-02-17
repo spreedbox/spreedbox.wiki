@@ -19,7 +19,7 @@ Every time the Spreedbox has no Ethernet link and no other network connection ca
 
 To start the Spreedbox, just connect it to power with the power supply. The Spreedbox LEDs will start flashing red after about 20 seconds indicating that the Spreedbox is preparing itself. 
 
-On first boot, the Spreedbox will automatically resize the storage to use the full size of the SD card and generate keys/certificates for the various encrypted services, including a self-signed TLS certificate and the SSH server keys. That's why the first boot might take a little longer.
+On first boot, the Spreedbox will automatically resize the storage to use the full size of the SD card and generate keys/certificates for the various encrypted services, including a self-signed TLS certificate and the SSH server keys. The first boot might take longer (approx. 30 seconds), depending on the size of your SD card.
 
 When finished preparing, the Spreedbox LEDs will be a steady light blue (the Spreed.ME color). This LED state is the normal operation default state and your Spreedbox will usually show this color.
 
