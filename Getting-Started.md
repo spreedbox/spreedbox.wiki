@@ -1,6 +1,6 @@
 ## Setting up
 
-To setup the Spreedbox, a network connection is required. The Spreedbox has integrated Ethernet which is configured to use DHCP by default and tries to register as host `spreedbox` in the network.
+To set up the Spreedbox, a network connection is required. The Spreedbox has integrated Ethernet which is configured to use DHCP by default and tries to register as host `spreedbox` in the network.
 
 Every time the Spreedbox has no Ethernet link and no other network connection can be established after 1 minute, the Spreedbox will automatically start an encrypted Wi-Fi hotspot with the SSID `spreedbox`. See <a href="#wifi">Setup with Wi-Fi</a> for details.
 
