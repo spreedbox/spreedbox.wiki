@@ -1,4 +1,4 @@
-For the Spreedbox to be reachable from the Internet, a public hostname is required. If you have a static IP address, you can register a domain and have it point to your IP. Otherwise a dynamic DNS provider can be used to register a subdomain that gets updated to resolve to the the currently active IP.
+For the Spreedbox to be reachable from the Internet, a public hostname is required. If you have a static IP address, you can register a domain and have it point to your IP. Otherwise, a dynamic DNS provider can be used to register a subdomain that gets updated to resolve to the currently active IP.
 
 ## DNS or Dynamic DNS
 
@@ -19,4 +19,4 @@ the `/etc/owncloud/additional_trusted_domains.conf` file.
 
 ## Check access
 
-You should now be able to access your Spreedbox from the Internet using the hostname you have chosen with the DNS provider. If you use the Spreedbox automatically generated SSL certificate, your browser will show a security warning as the SSL certificate is not valid for the new hostname you have just added. You can accept the certificate warning and continue. As a next step you can [[generate a "Let's Encrypt" certificate]] to get a fully valid SSL certificate for your Spreedbox for free.
+You should now be able to access your Spreedbox from the Internet using the hostname you have chosen with the DNS provider. If you use the Spreedbox automatically generated SSL certificate, your browser will show a security warning as the SSL certificate is not valid for the new hostname you have just added. You can accept the certificate warning and continue. As a next step, you can [[generate a "Let's Encrypt" certificate]] to get a fully valid SSL certificate for your Spreedbox for free.
