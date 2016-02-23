@@ -1,10 +1,11 @@
-The Spreedbox firmware is released as compressed disk image. Download the firmware file and place it into some directory. 
+The Spreedbox firmware is released as compressed disk image. Download the latest `spreedbox-trusty-armhf.img.xz` firmware file from the [Spreedbox firmware](https://github.com/spreedbox/spreedbox-firmware/releases/latest) latest release page. 
 
 **All data and configuration is lost when you flash the firmware**.
 
+<a name="verify"></a>
 ## Verify firmware integrity
 
-After you have downloaded the firmware file, you can check its integrity with `sha256sum` (Mac OS and Linux). At the same location where you downloaded the image, there should be a file `SHA256SUMS` which contains the correct checksum of the disk image. Generate the checksum of your downloaded disk image with the `sha256sum` command. If you use Windows, you can get a `sha256sum` utility from [here](http://www.labtestproject.com/files/win/sha256sum/sha256sum.exe).
+After you have downloaded the firmware file, you can check its integrity with `sha256sum` (Mac OS and Linux). The correct check sums are found at the [Spreedbox firmware](https://github.com/spreedbox/spreedbox-firmware) project - just make sure you compare with the correct tagged version. Generate the checksum of your downloaded disk image with the `sha256sum` command. If you use Windows, you can get a `sha256sum` utility from [here](http://www.labtestproject.com/files/win/sha256sum/sha256sum.exe).
 
 <a name="extract"></a>
 ## Extract firmware image
