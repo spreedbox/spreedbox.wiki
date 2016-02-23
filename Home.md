@@ -1,3 +1,7 @@
 ## Welcome to the Spreedbox wiki!
 
-- [[Getting Started]]
+To get your Spreedbox set up, follow the [[Getting Started]]. After that you might be interested in allowing others to connect to your Spreedbox, so see the [[Connect from the Internet]] instructions and then create a trusted SSL certificate with [[Generate a Let's Encrypt certificate]].
+
+It is always good to update your Spreedbox with [[Software Update]].
+
+If you have feedback or issues, please let us know and use our [Spreedbox Issue Tracker](https://github.com/spreedbox/spreedbox/issues).
