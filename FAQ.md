@@ -35,3 +35,7 @@ The Spreedbox automatically created a self-signed SSL certificate on first boot.
 ## Where do i download the the latest firmware image?
 
 The Spreedbox firmware images are released at the [Spreedbox Firmware](https://github.com/spreedbox/spreedbox-firmware). Find the latest release [here](https://github.com/spreedbox/spreedbox-firmware/releases/latest).
+
+## What is the minimum SD card size for the Spreedbox?
+
+Spreedbox firmware image size is currently 1.1GiB. This means that you can even use a 2GB SD card. The Spreedbox will automatically resize the file system to use the complete space (if the resize brings a 10% or higher disk space gain) on boot.
