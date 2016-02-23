@@ -4,4 +4,6 @@ To get your Spreedbox set up, follow the [[Getting Started]]. After that you mig
 
 It is always good to update your Spreedbox with [[Software Update]].
 
-If you have feedback or issues, please let us know and use our [Spreedbox Issue Tracker](https://github.com/spreedbox/spreedbox/issues).
+If you have feedback or issues please check the [[FAQ]]. 
+
+If you have issues or questions please let us know and use our [Spreedbox Issue Tracker](https://github.com/spreedbox/spreedbox/issues).
