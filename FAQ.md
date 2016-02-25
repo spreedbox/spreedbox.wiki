@@ -2,7 +2,7 @@
 
 The default SSH username is `spreedbox` with password `spreedbox`.
 
-## What is the root password?
+## What is the default root password?
 
 The user `root` doesn't have a password set by default. You can use `sudo` as user `spreedbox` to run any commands that require superuser permissions. See the [Ubuntu Wiki](https://help.ubuntu.com/community/RootSudo) for further information.
 
