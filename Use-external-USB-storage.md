@@ -12,3 +12,5 @@ The following steps make these accessible from Owncloud:
 6. You can also create additional folders for subpaths of an external drive, use format `/run/usbmount/mydrive/path/to/folder` for the `Location` field in that case.
 
 Please note that file systems vfat, exfat, ntfs, ext2, ext3 and ext4 are currently supported.
+
+Further information are also available at https://doc.owncloud.org/server/8.0/admin_manual/configuration_files/external_storage_configuration_gui.html
