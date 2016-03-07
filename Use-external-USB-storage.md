@@ -1,5 +1,3 @@
-## Use external USB storage
-
 The builtin storage of the Spreedbox is rather limited, so in most cases an external USB harddrive is used to store files and images that get uploaded to Owncloud.
 
 Since [firmware image 20160304](https://github.com/spreedbox/spreedbox-firmware/releases/tag/v20160304) (or software upgrades after March 4th), all necessary components to automatically detect connected USB drives is available.
