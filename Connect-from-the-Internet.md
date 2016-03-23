@@ -10,6 +10,8 @@ If the Spreedbox is not connected directly to the Internet, the router and/or
 firewall must be configured to forward ports `80` (http) and `443` (https) to the
 internal IP of the Spreedbox.
 
+See [[Run webserver on custom ports]] on how the ports used by the Spreedbox can be changed.
+
 ## Trusted domains configuration
 
 For security reasons, the Spreedbox allows only requests to "trusted" domains. Internal hostnames are trusted automatically, all external hostname(s) must be added to the file `/etc/owncloud/additional_trusted_domains.conf`. Enter one hostname per line, all blank lines and lines starting with # are ignored.
