@@ -6,7 +6,7 @@ Further information about available parameters can be found in the [nginx docume
 
 Make sure to reload the nginx configuration afterwards:
 
-    $ sudo nginx reload
+    $ sudo service nginx reload
 
 In addition you will have to update the configuration of the Spreed plugin in `/etc/spreedme/owncloud/config.php`.
 
