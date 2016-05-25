@@ -1,5 +1,36 @@
 To support users which cannot establish peer-2-peer connections due to firewall restrictions or otherwise restricted networks, a TURN server is required to proxy realtime data through a public network. The Spreedbox Spreed WebRTC server can grant TURN credentials to users if a TURN server is added to the configuration.
 
+## TURN server configuration
+
+It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. An open source TURN server implementation is available at https://github.com/coturn/coturn - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use Coturn version 4.5 or later.
+
+Minimal example configuration:
+
+```
+listening-port=443
+#tls-listening-port=443
+alt-listening-port=3478
+#alt-tls-listening-port=5349
+listening-ip=<public-ip-1>
+#listening-ip=<public-ip-2>
+relay-ip=<public-ip-1>
+fingerprint
+lt-cred-mech
+use-auth-secret
+static-auth-secret=<static-auth-secret>
+realm=spreedbox.local
+total-quota=100
+bps-capacity=0
+stale-nonce
+#cert=/path/to/tls/cert-with-chain.pem
+#pkey=/path/to/tls/private-key.pem
+cipher-list="DEFAULT"
+no-loopback-peers
+no-multicast-peers
+```
+
+Replace the values accordingly in `/etc/turnserver.conf` (assuming you installed on Debian/Ubuntu with packaging). For detailed information on these configuration options see [Coturn example configuration](https://github.com/coturn/coturn/blob/master/examples/etc/turnserver.conf). It is recommended to have two public IP addresses. If you have only one most cases will work just fine but some might not. The value for `<static-auth-secret>` should be long and securely generated and is needed together with the IPs and ports in the next section for Spreed WebRTC configuration. If you choose to enable TLS for TURN then make sure to have a offically trusted certificate and use the correct hostname in TURN URIs.
+
 ## Spreed WebRTC configuration
 
 The custom configuration file for Spreed WebRTC on the Spreedbox is found in `/etc/spreed/webrtc.conf`. That file is empty by default, so to add a TURN server which is using shared secret authentication run the following command.
@@ -13,7 +44,33 @@ stunURIs =
 EOF
 ```
 
-Replace `<ip>:<port>` with the IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers.
+Replace `<ip>:<port>` with the IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers. The above example uses `turn:` protocol which means that the TURN server connection is done unencrypted. To use an encrypted connection, use `turns:` protocol. Not that `turns:` is not supported by all browsers and that the TURN encryption only is used for the TURN protocol - the Spreedbox realtime WebRTC data is always end-to-end encrypted, no matter if `turn:` or `turns:`. If the TURN server supports TLS connections then make sure that you use the correct host in the TURN URI as the certificate is validated (example: turns:turn.spreed.me:443?transport=udp) - else the TURN connection will fail.
 
 Next replace `<static-auth-secret>` with whatever secret is configured at the TURN server. Shared secret mode is the only mode for TURN credentials supported by Spreed WebRTC.
+
+If you have changed `/etc/spreed/webrtc.conf` before, make sure that you now do not have multiple `[app]` sections and the restart the Spreed WebRTC service.
+
+```bash
+sudo restart spreed-webrtc
+```
+
+All clients need to reload after the TURN configuration was changed, to retrieve credentials and will automatically try to use TURN when required and a peer connection is to be created.
+
+## Check that TURN is used
+
+How to check if TURN is used depends on the client / browser. In Chromium based browsers WebRTC logs can be viewd at `chrome://webrtc-internals`. TURN candidates show up as `relay` type. Similarly Firefox shows the WebRTC details at `about:webrtc` and TURN candidates as `relayed`. The candidates IP address is one of the TURN servers external addresses.
+
+Note that TURN is used as last resort and only when everything else failed.
+
+## Notes on security when using TURN
+
+The TURN server knows and can log who is communicating with whom based on the IP address where the TURN connection comes from or wants to connect to. WebRTC traffic is relayed unmodified after the TURN connection is established - so technically for WebRTC there is no difference with or without TURN. Using TURN does not weaking WebRTC security as WebRTC uses DTLS-SRTP. On top of that the traffic between the client and the TURN server can be TLS encrypted if setup for `turns:` protocol.
+
+
+
+
+
+
+
+
 
