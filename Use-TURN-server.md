@@ -1,4 +1,4 @@
-To support users which cannot establish peer-2-peer connections due to firewall restrictions or otherwise restricted networks, a TURN server is required to proxy realtime data through a public network. The Spreedbox Spreed WebRTC server can grant TURN credentials to users if a TURN server is added to the configuration.
+To support users which cannot establish peer-2-peer connections due to firewall restrictions or otherwise restricted networks, a TURN server is required to proxy realtime data through a public network.
 
 ## TURN server configuration
 
