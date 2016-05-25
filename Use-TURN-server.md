@@ -2,7 +2,7 @@ To support users which cannot establish peer-2-peer connections due to firewall 
 
 ## TURN server configuration
 
-It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. An open source TURN server implementation is available at https://github.com/coturn/coturn - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use Coturn version 4.5 or later.
+It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. A free and open source TURN server implementation is available at [https://github.com/coturn/coturn](https://github.com/coturn/coturn) - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use coturn version 4.5 or later.
 
 Minimal example configuration:
 
@@ -30,6 +30,8 @@ no-multicast-peers
 ```
 
 Replace the values accordingly in `/etc/turnserver.conf` (assuming you installed on Debian/Ubuntu with packaging). For detailed information on these configuration options see [Coturn example configuration](https://github.com/coturn/coturn/blob/master/examples/etc/turnserver.conf). It is recommended to have two public IP addresses. If you have only one most cases will work just fine but some might not. The value for `<static-auth-secret>` should be long and securely generated and is needed together with the IPs and ports in the next section for Spreed WebRTC configuration. If you choose to enable TLS for TURN then make sure to have a offically trusted certificate and use the correct hostname in TURN URIs.
+
+Warning: A TURN server can potentially generate a lot of traffic as it is essentially an proxy between arbitrary parties only protected by the credentials issued to Spreedbox WebRTC users. Make sure you have traffic warnings in place and use a limit to the overall TURN server bandwidth using the `bps-capacity` configuration directive as shown above.
 
 ## Spreed WebRTC configuration
 
