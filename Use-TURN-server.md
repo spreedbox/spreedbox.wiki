@@ -2,9 +2,9 @@ To support users which cannot establish peer-2-peer connections due to firewall 
 
 ## TURN server configuration
 
-It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. A free and open source TURN server implementation is available at [https://github.com/coturn/coturn](https://github.com/coturn/coturn) - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use coturn version 4.5 or later.
+It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. A free and open source TURN server implementation is available at [https://github.com/coturn/coturn](https://github.com/coturn/coturn) - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use coturn version 4.5 or later. For example a compatible server with large amount of free traffic can be set up on any of the cheap VPS providers out there for a low monthly/yearly fee. Just make sure the server has low latency for the users you expect to use TURN (means choose the provider location as close as possible to the users).
 
-Minimal example configuration:
+Example coturn configuration:
 
 ```
 listening-port=443
@@ -33,7 +33,7 @@ Replace the values accordingly in `/etc/turnserver.conf` (assuming you installed
 
 Warning: A TURN server can potentially generate a lot of traffic as it is essentially an proxy between arbitrary parties only protected by the credentials issued to Spreedbox WebRTC users. Make sure you have traffic warnings in place and use a limit to the overall TURN server bandwidth using the `bps-capacity` configuration directive as shown above.
 
-## Spreed WebRTC configuration
+## Spreebox configuration
 
 The custom configuration file for Spreed WebRTC on the Spreedbox is found in `/etc/spreed/webrtc.conf`. That file is empty by default, so to add a TURN server which is using shared secret authentication run the following command.
 
@@ -46,17 +46,19 @@ stunURIs =
 EOF
 ```
 
-Replace `<ip>:<port>` with the IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers. The above example uses `turn:` protocol which means that the TURN server connection is done unencrypted. To use an encrypted connection, use `turns:` protocol. Not that `turns:` is not supported by all browsers and that the TURN encryption only is used for the TURN protocol - the Spreedbox realtime WebRTC data is always end-to-end encrypted, no matter if `turn:` or `turns:`. If the TURN server supports TLS connections then make sure that you use the correct host in the TURN URI as the certificate is validated (example: turns:turn.spreed.me:443?transport=udp) - else the TURN connection will fail.
+Replace `<ip>:<port>` with the IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers. The above example uses `turn:` protocol which means that the TURN server connection is done unencrypted. To use an encrypted connection, use `turns:` protocol. Note that `turns:` is not supported by all browsers and that the TURN encryption only is used for the TURN protocol - the Spreedbox realtime WebRTC data is always end-to-end encrypted, no matter if `turn:` or `turns:`. If the TURN server supports TLS connections then make sure that you use the correct host in the TURN URI as the certificate is validated (example: turns:turn.spreed.me:443?transport=udp) - else the TURN connection will fail.
 
 Next replace `<static-auth-secret>` with whatever secret is configured at the TURN server. Shared secret mode is the only mode for TURN credentials supported by Spreed WebRTC.
 
-If you have changed `/etc/spreed/webrtc.conf` before, make sure that you now do not have multiple `[app]` sections and the restart the Spreed WebRTC service.
+TURN servers usually also can provide STUN. Thus, the `stunURIs` configuration can be empty if a TURN server is available.
+
+If you have changed `/etc/spreed/webrtc.conf` before, make sure that you now do not have multiple `[app]` sections and then restart the Spreed WebRTC service to apply the changes.
 
 ```bash
 sudo restart spreed-webrtc
 ```
 
-All clients need to reload after the TURN configuration was changed, to retrieve credentials and will automatically try to use TURN when required and a peer connection is to be created.
+All clients need to reload after the TURN configuration was changed, to retrieve the new configuration and TURN credentials.
 
 ## Check that TURN is used
 
@@ -67,12 +69,3 @@ Note that TURN is used as last resort and only when everything else failed.
 ## Notes on security when using TURN
 
 The TURN server knows and can log who is communicating with whom based on the IP address where the TURN connection comes from or wants to connect to. WebRTC traffic is relayed unmodified after the TURN connection is established - so technically for WebRTC there is no difference with or without TURN. Using TURN does not weaking WebRTC security as WebRTC uses DTLS-SRTP. On top of that the traffic between the client and the TURN server can be TLS encrypted if setup for `turns:` protocol.
-
-
-
-
-
-
-
-
-
