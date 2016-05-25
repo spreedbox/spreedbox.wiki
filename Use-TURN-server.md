@@ -4,7 +4,7 @@ To support users which cannot establish peer-2-peer connections due to firewall 
 
 It is recommended to run your own TURN server on a server with a direct Internet connection / public IP. A free and open source TURN server implementation is available at [https://github.com/coturn/coturn](https://github.com/coturn/coturn) - all examples below assume that you use coturn. Coturn is available as package for Ubuntu and Debian easily. Make sure you use coturn version 4.5 or later. For example a compatible server with large amount of free traffic can be set up on any of the cheap VPS providers out there for a low monthly/yearly fee. Just make sure the server has low latency for the users you expect to use TURN (means choose the provider location as close as possible to the users).
 
-Example coturn configuration:
+Example Spreedbox WebRTC coturn configuration:
 
 ```
 listening-port=443
