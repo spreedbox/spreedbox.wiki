@@ -50,5 +50,5 @@ Spreedbox firmware image size is currently 1.1GiB. This means that you can even 
 
 ## Some peer connections fail, what can be done?
 
-Some users might not be able to connect peer-to-peer and a TURN server is required for those users. See [[Use TURN server]] for setup instructions.
+This is often the case when one peer is in a restricted network. Such networks might have firewall rules which forbid direct peer-to-peer connections. For such users, a TURN server is required. See [[Use TURN server]] for details and setup instructions.
 
