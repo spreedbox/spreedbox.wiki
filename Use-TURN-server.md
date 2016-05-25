@@ -1,4 +1,4 @@
-To support users which cannot establish peer-2-peer connections due to firewall restrictions or otherwise restricted networks, a TURN server is required to proxy realtime data through a public network.
+To support users which cannot establish peer-to-peer connections due to firewall restrictions or otherwise restricted networks, a TURN server is required to proxy realtime data through a public network.
 
 ## TURN server configuration
 
@@ -46,7 +46,7 @@ stunURIs =
 EOF
 ```
 
-Replace `<host>:<port>` with the host or IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers. The above example uses `turn:` protocol which means that the TURN server connection is done unencrypted. To use an encrypted connection, use `turns:` protocol. Note that `turns:` is not supported by all browsers and that the TURN encryption only is used for the TURN protocol - the Spreedbox realtime WebRTC data is always end-to-end encrypted, no matter if `turn:` or `turns:`. If the TURN server supports TLS connections then make sure that you use the correct host in the TURN URI as the certificate is validated (example: turns:turn.spreed.me:443?transport=udp) - else the TURN connection will fail.
+Replace `<ip>:<port>` with the IP address and port of the TURN server you want to use. For best firewall compatibility, it is recommended that the TURN server supports both TCP and UDP and uses port `443`. Currently, browsers can only use IPv4 TURN servers. The above example uses `turn:` protocol which means that the TURN server connection is done unencrypted. To use an encrypted connection, use `turns:` protocol. Note that `turns:` is not supported by all browsers and that the TURN encryption only is used for the TURN protocol - the Spreedbox realtime WebRTC data is always end-to-end encrypted, no matter if `turn:` or `turns:`. If the TURN server supports TLS connections then make sure that you use the correct host in the TURN URI as the certificate is validated (example: turns:turn.spreed.me:443?transport=udp) - else the TURN connection will fail.
 
 Next replace `<static-auth-secret>` with whatever secret is configured at the TURN server. Shared secret mode is the only mode for TURN credentials supported by Spreed WebRTC.
 
