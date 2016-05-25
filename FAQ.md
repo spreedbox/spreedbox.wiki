@@ -47,3 +47,8 @@ The Spreedbox firmware images are released at the [Spreedbox Firmware](https://g
 ## What is the minimum SD card size for the Spreedbox?
 
 Spreedbox firmware image size is currently 1.1GiB. This means that you can even use a 2GB SD card. The Spreedbox will automatically resize the file system to use the complete space (if there is at least 10% unused space) on boot.
+
+## Some peer connections fail, what can be done?
+
+Some users might not be able to connect peer-to-peer and a TURN server is required for those users. See [[Use TURN server]] for setup instructions.
+
