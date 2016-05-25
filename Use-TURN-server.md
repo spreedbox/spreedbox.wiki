@@ -68,4 +68,8 @@ Note that TURN is used as last resort and only when everything else failed.
 
 ## Notes on security when using TURN
 
-The TURN server knows and can log who is communicating with whom based on the IP address where the TURN connection comes from or wants to connect to. WebRTC traffic is relayed unmodified after the TURN connection is established - so technically for WebRTC there is no difference with or without TURN. Using TURN does not weaking WebRTC security as WebRTC uses DTLS-SRTP. On top of that the traffic between the client and the TURN server can be TLS encrypted if setup for `turns:` protocol.
+The TURN server knows and can log who is communicating with whom based on the IP address where the TURN connection comes from or wants to connect to. 
+
+WebRTC traffic is relayed unmodified after the TURN connection is established - so technically for WebRTC there is no difference with or without TURN. Using TURN does not weaken WebRTC security as WebRTC uses DTLS-SRTP. 
+
+On top of that the traffic between the client and the TURN server can be TLS encrypted if setup for `turns:` protocol.
