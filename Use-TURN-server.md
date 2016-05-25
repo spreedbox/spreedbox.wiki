@@ -24,7 +24,7 @@ bps-capacity=0
 stale-nonce
 #cert=/path/to/tls/cert-with-chain.pem
 #pkey=/path/to/tls/private-key.pem
-cipher-list="DEFAULT"
+cipher-list="ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AES:RSA+3DES:!ADH:!AECDH:!MD5"
 no-loopback-peers
 no-multicast-peers
 ```
