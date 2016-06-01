@@ -33,7 +33,7 @@ Replace the values accordingly in `/etc/turnserver.conf` (assuming you installed
 
 Warning: A TURN server can potentially generate a lot of traffic as it is essentially an proxy between arbitrary parties only protected by the credentials issued to Spreedbox WebRTC users. Make sure you have traffic warnings in place and use a limit to the overall TURN server bandwidth using the `bps-capacity` configuration directive as shown above.
 
-## Spreebox configuration
+## Spreedbox configuration
 
 The custom configuration file for Spreed WebRTC on the Spreedbox is found in `/etc/spreed/webrtc.conf`. That file is empty by default, so to add a TURN server which is using shared secret authentication run the following command.
 
