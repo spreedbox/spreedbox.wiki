@@ -14,14 +14,6 @@ The following commands work on Mac OS and Linux. For Windows please use a SSH cl
 
 This updates the software catalog and then applies all available upgrades. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer.
 
-### Cleaning up old packages
-
-The Spreedbox has limited disk space on the system boot partition. Thus it is recommended to auto clean no longer needed packages after an update.
-
-```bash
-~$ sudo apt-get -y autoremove
-```
-
 ### Reboot to activate all changes
 
 After the upgrade has completed it is a good idea to reboot the Spreedbox with `sudo reboot` command so all changes are applied and become active.
