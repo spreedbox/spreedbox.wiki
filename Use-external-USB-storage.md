@@ -1,6 +1,6 @@
-The built-in storage of the Spreedbox is rather limited, so in most cases an external USB hard drive is used to store files and images that get uploaded to Nextcloud.
+The built-in storage of the Spreedbox is rather limited, so in most cases, an external USB hard drive is used to store files and images that get uploaded to Nextcloud.
 
-Since [firmware image 20160304](https://github.com/spreedbox/spreedbox-firmware/releases/tag/v20160304) (or software upgrades after March 4th), all necessary components to automatically detect connected USB drives is available.
+Since [firmware image 20160304](https://github.com/spreedbox/spreedbox-firmware/releases/tag/v20160304) (or software upgrades after March 4th), all necessary components to automatically detect connected USB drives are available.
 
 The following steps make these accessible from Nextcloud:
 
