@@ -10,6 +10,6 @@ Make sure to reload the nginx configuration afterwards:
 
 In addition, you will have to update the configuration of the Spreed plugin in `/etc/spreedme/nextcloud/config.php`.
 
-Set the variable `SPREED_WEBRTC_ORIGIN` to your hostname including the (new) port, e.g.
+Set the variable `SPREED_WEBRTC_ORIGIN` to the (new) port, e.g.
 
-    const SPREED_WEBRTC_ORIGIN = 'https://my-spreedbox:8443';
+    const SPREED_WEBRTC_ORIGIN = ':8443';
