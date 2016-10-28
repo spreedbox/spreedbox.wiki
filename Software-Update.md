@@ -2,9 +2,9 @@ The Spreedbox is based on Ubuntu Linux 14.04 (trusty) with armhf architecture. I
 
 ## Manual update via SSH
 
-The Spreedbox provides a SSH server which can be used to upgrade the Spreedbox software from the repositories. The default SSH user is name is `spreedbox` with password `spreedbox`.
+The Spreedbox provides an SSH server which can be used to upgrade the Spreedbox software from the repositories. The default SSH user is name is `spreedbox` with password `spreedbox`.
 
-The following commands work on Mac OS and Linux. For Windows please use a SSH client like [PuTTY](http://www.putty.org/). 
+The following commands work on Mac OS and Linux. For Windows please use an SSH client like [PuTTY](http://www.putty.org/). 
 
 ```bash
 ~$ ssh spreedbox@spreedbox
@@ -16,4 +16,4 @@ This updates the software catalog and then applies all available upgrades. Durin
 
 ### Reboot to activate all changes
 
-After the upgrade has completed it is a good idea to reboot the Spreedbox with `sudo reboot` command so all changes are applied and become active.
+After the upgrade has completed it is a good idea to reboot the Spreedbox with `sudo reboot` so all changes are applied and become active.
