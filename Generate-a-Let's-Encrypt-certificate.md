@@ -12,7 +12,7 @@ should be fine to use.
 Make sure the hostname resolves to the IP address of your Spreedbox and that
 the ports `80` (http) and `443` (https) are forwarded to your Spreedbox. This is
 also a good time to make sure the hostname is added to the list of trusted
-domains in `/etc/owncloud/additional_trusted_domains.conf`.
+domains in `/etc/nextcloud/additional_trusted_domains.conf`.
 See [[Connect from the Internet]] for further information.
 
 ## Request certificate
