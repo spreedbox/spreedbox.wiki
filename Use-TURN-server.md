@@ -73,3 +73,40 @@ The TURN server knows and can log who is communicating with whom based on the IP
 WebRTC traffic is relayed unmodified after the TURN connection is established - so technically for WebRTC there is no difference with or without TURN. Using TURN does not weaken WebRTC security as WebRTC uses DTLS-SRTP. 
 
 On top of that the traffic between the client and the TURN server can be TLS encrypted if setup for `turns:` protocol.
+
+
+## Run TURN server on Spreedbox behind NAT
+
+For testing purposes, the TURN server can also be configured to run on the
+Spreedbox itself, even if it is located behind a NAT.
+
+While this is not recommended and should not be used for production, it usually
+is sufficient for testing or running with only a couple of participants - all
+depending on the network connectivity of the Spreedbox.
+
+Currently there are no official Coturn packages for the Ubuntu 14.04 as shipped
+with the Spreedbox, but you can install it from an external PPA:
+
+    $ sudo apt-get install software-properties-common
+    $ sudo add-apt-repository ppa:fancycode/coturn
+    $ sudo apt-get update
+    $ sudo apt-get install coturn
+
+Next, follow the configuration as described above, but make sure to leave the
+settings `listening-ip` and `relay-ip` unconfigured (i.e. commented out). Also
+the port `443` as described above is already used for the webservice on the
+Spreedbox, so you must select another one (you can keep the default `3478`).
+
+Please note that the port you configure here must be setup in your firewall to
+be forwarded to the Spreedbox.
+
+Configure `spreed-webrtc` as described above and use your external hostname / IP
+for the `turnURIs` and don't configure the `stunURIs` to be empty (you can just
+remove the line so the default is used).
+
+After restarting `coturn` and `spreed-webrtc`, you should be able to connect
+participants from outside your NAT with people inside.
+
+If it still doesn't work, you might need to configure the setting `external-ip`
+in `/etc/turnserver.conf` to your external IP (i.e. outside your NAT) and
+restart the `coturn` service.
