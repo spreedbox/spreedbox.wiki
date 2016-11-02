@@ -85,7 +85,7 @@ is sufficient for testing or running with only a couple of participants - all
 depending on the network connectivity of the Spreedbox.
 
 Currently there are no official Coturn packages for the Ubuntu 14.04 as shipped
-with the Spreedbox, but you can install it from an external PPA:
+with the Spreedbox, but you can install it from an [external PPA](https://launchpad.net/~fancycode/+archive/ubuntu/coturn):
 
     $ sudo apt-get install software-properties-common
     $ sudo add-apt-repository ppa:fancycode/coturn
