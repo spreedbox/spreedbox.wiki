@@ -7,9 +7,3 @@ Further information about available parameters can be found in the [nginx docume
 Make sure to reload the nginx configuration afterwards:
 
     $ sudo service nginx reload
-
-In addition, you will have to update the configuration of the Spreed plugin in `/etc/spreedme/nextcloud/config.php`.
-
-Set the variable `SPREED_WEBRTC_ORIGIN` to the (new) port, e.g.
-
-    const SPREED_WEBRTC_ORIGIN = ':8443';
