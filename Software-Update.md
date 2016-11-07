@@ -3,13 +3,14 @@ The Spreedbox is based on Ubuntu Linux 14.04 (trusty) with armhf architecture. I
 ## Manual update via SSH
 
 The Spreedbox provides an SSH server which can be used to upgrade the Spreedbox software from the repositories. The default SSH user is name is `spreedbox` with password `spreedbox`.
+If you can't connect to the Spreedbox via SSH, make sure to [enable SSH](https://github.com/spreedbox/spreedbox/wiki/FAQ#how-can-i-enabledisable-ssh-through-the-browser).
 
 The following commands work on Mac OS and Linux. For Windows please use an SSH client like [PuTTY](http://www.putty.org/). 
 
-```bash
-~$ ssh spreedbox@spreedbox
-~$ sudo apt-get update 
-~$ sudo apt-get -y dist-upgrade
+```sh
+$ ssh spreedbox@spreedbox
+$ sudo apt-get update 
+$ sudo apt-get -y dist-upgrade
 ```
 
 This updates the software catalog and then applies all available upgrades. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer.
