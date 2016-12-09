@@ -10,7 +10,7 @@ Note that login as `root` either directly or through SSH is disabled for [securi
 
 ## What is the IP address of the Spreedbox?
 
-The default configuration uses DHCP for Ethernet. So the IP address is assigned by your DHCP server. The Spreedbox tries to register as `spreedbox` on the network. 
+The default configuration uses DHCP for Ethernet. So the IP address is assigned by your DHCP server. The Spreedbox tries to register as `spreedbox` on the network. On some Windows installations it might be necessary to add `.local` to the hostname, so the Spredbox must be accessed as `spreedbox.local` (see [this post](http://stackoverflow.com/questions/330395/dns-problem-nslookup-works-ping-doesnt) for details).
 
 When the Spreedbox has no network connection, it starts a Wi-Fi hotspot where the hostname is also `spreedbox` with IP `192.168.43.1`.
 
