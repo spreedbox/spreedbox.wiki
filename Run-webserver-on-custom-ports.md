@@ -1,6 +1,6 @@
 By default, the Spreedbox listens on ports 80/tcp for http and 443/tcp for https which in some cases might already be used for other services, so they need to be customized on the Spreedbox.
 
-The Spreedbox is running [nginx](http://nginx.org) as webservice. To change the ports it is listening on, the file `/etc/nginx/sites-enabled/default` must be modified (either as root or through `sudo`).
+The Spreedbox is running [nginx](http://nginx.org) as a web server. To change the ports it is listening on, the file `/etc/nginx/sites-enabled/default` must be modified (either as root or through `sudo`).
 
 Further information about available parameters can be found in the [nginx documentation](http://nginx.org/en/docs/http/ngx_http_core_module.html#listen).
 
