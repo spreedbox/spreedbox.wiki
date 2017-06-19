@@ -13,7 +13,7 @@ $ sudo apt-get update
 $ sudo apt-get -y dist-upgrade
 ```
 
-This updates the software catalog and then applies all available upgrades. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer.
+This updates the software catalog and then applies all available upgrades. During upgrade you might be prompted to review configuration changes. If unsure and if you did not change configuration files directly, always pick the default answer. Changes to `/etc/php*/fpm/pool.d/www.conf` and `/etc/php*/*/php.ini` are usually safe to overwrite as they get updated automatically with settings to improve performance for the Spreedbox.
 
 ### Reboot to activate all changes
 
