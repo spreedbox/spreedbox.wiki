@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
-* [[SSH]]
+* [[Enable SSH]]
 * [[Connect from the Internet]]
 * [[Generate a Let's Encrypt certificate]]
 * [[TURN Server]]
