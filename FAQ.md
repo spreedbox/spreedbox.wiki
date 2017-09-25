@@ -50,5 +50,5 @@ The Spreedbox firmware images are released at the [Spreedbox Firmware](https://g
 
 ## Some peer connections fail, what can be done?
 
-This is often the case when one peer is on a restricted network. Such networks might have firewall rules which forbid direct peer-to-peer connections. For such users, a TURN server is required. See [[Use TURN server]] for details and setup instructions.
-
+This is often the case when one peer is on a restricted network. Such networks might have firewall rules which forbid direct peer-to-peer connections. For such users, a TURN server is required. See [[TURN server]] for details and setup instructions.
+You should also check your browser extensions as some browser extensions can interfere with the workings of the connection, specifically you should disable any ad blocker extensions.
