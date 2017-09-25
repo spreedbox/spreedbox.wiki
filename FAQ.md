@@ -20,7 +20,7 @@ We recommend to follow the [[Getting-Started]] instructions for setting up the n
 
 ## How can I enable/disable SSH through the browser?
 
-Open the configuration page of your Spreedbox and check "SSH".
+Open the configuration page of your Spreedbox and check "SSH". See [Enable SSH](https://github.com/spreedbox/spreedbox/wiki/Enable-SSH) for a step-by-step tutorial.
 
 ## How can I reset the network configuration?
 
