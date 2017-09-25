@@ -11,4 +11,4 @@ You also have the option of usering an external TURN server on a remote server.
  ![](images/SpreedboxSettings-TURNMenu.png)
 
 Enter the public domain name and the port (3478 by default).  
-![](SpreedboxSettings-UseInternalTURN.png)
+![](images/SpreedboxSettings-UseInternalTURN.png)
