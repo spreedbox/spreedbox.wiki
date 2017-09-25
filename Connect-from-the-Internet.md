@@ -7,7 +7,7 @@ Some routers support dynamic DNS providers directly, see the documentation or we
 ## Setup port forwarding
 
 If the Spreedbox is not connected directly to the Internet, the router and/or
-firewall must be configured to forward ports `80` (http) and `443` (https) to the
+firewall must be configured to forward ports `80` (http), `443` (https), 3478 (TURN), 5222 (Instant Messaging) and 5269 (Federated Instant Messaging) to the
 internal IP of the Spreedbox.
 
 See [[Run webserver on custom ports]] on how the ports used by the Spreedbox can be changed.
