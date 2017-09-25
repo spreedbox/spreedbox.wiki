@@ -16,9 +16,7 @@ See [[Run webserver on custom ports]] on how the ports used by the Spreedbox can
 
 For security reasons, the Spreedbox allows only requests to "trusted" domains. Internal hostnames are trusted automatically, all external hostname(s) must be added to the file `/etc/nextcloud/additional_trusted_domains.conf`. Enter one hostname per line, all blank lines and lines starting with # are ignored.
 
-You will need to connect to the Spreedbox via SSH, see [[Enable SSH]] if you have not already enabled SSH.  Connect to the Spreedbox via SSH and using a text editor edit the /etc/nextcloud/additional_trusted_domains.conf and add your hostname to the file then save the file.
-Run `sudo spreedbox-update-trusted-domains` every time after you have changed and saved 
-the `/etc/nextcloud/additional_trusted_domains.conf` file.
+You will need to connect to the Spreedbox via SSH, see [[Enable SSH]] if you have not already enabled SSH.  Connect to the Spreedbox via SSH and using a text editor edit the `/etc/nextcloud/additional_trusted_domains.conf` and add your hostname to the file. Then save the file and run `sudo spreedbox-update-trusted-domains`.
 
 ## Check access
 
