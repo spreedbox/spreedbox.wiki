@@ -48,6 +48,11 @@ WARNING: The following packages cannot be authenticated!
 To solve this error, the key must be manually upgraded by fetching it from a keyserver:
 ```sh
 $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys C575C565
+...
+gpg: requesting key C575C565 from hkp server keyserver.ubuntu.com
+gpg: key C575C565: "struktur AG Archive Signing Key (2015) <archive-signing@struktur.de>" 1 new signature
+gpg: Total number processed: 1
+gpg:         new signatures: 1
 ```
 
 Afterwards packages can be updated normally. Package signing keys will be published through regular package updates in the future to prevent problems like this from happening again.
