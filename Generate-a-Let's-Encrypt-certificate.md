@@ -28,7 +28,7 @@ Now the certificates can be generated using `letsencrypt.sh`. Please note that
 executing the command for the first time can take a couple of seconds while the
 private keys are generated.
 
-    $ letsencrypt.sh --cron
+    $ sudo letsencrypt.sh --cron
     # INFO: Using main config file /etc/letsencrypt.sh/config.sh
     # INFO: Using additional config file /etc/letsencrypt.sh/conf.d/empty.sh
     + Generating account key...
@@ -58,7 +58,6 @@ You should now be able to access your Spreedbox at `https://<domain>` with a
 fully valid SSL certificate without any browser security warning.
 
 ## Update Certificate
-The certificate is self updating every 30 days but there are times when you may want to force the update of the certificate such as where you change the domain name of the Spreedbox.  You can use --force in the command line to force an update to be performed immediately:
+The certificate is self updating every 30 days but there are times when you may want to force the update of the certificate such as where you change the domain name of the Spreedbox.  You can use `--force` in the command line to force an update to be performed immediately:
 
-letsencrypt.sh --force --cron
-
+    $ sudo letsencrypt.sh --force --cron
