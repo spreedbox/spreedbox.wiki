@@ -17,20 +17,22 @@ See [[Connect from the Internet]] for further information.
 
 ## Request certificate
 
-Edit `/etc/letsencrypt.sh/domains.txt` and add the hostname(s) you want to
+Edit `/etc/dehydrated/domains.txt` and add the hostname(s) you want to
 generate the certificates for. Format of the file is `domain alternative1 ...`,
 so if you have registered `myspreedbox.dyndns-provider.org` with an additional
 hostname of `myspreedbox.dyndns-provider2.org`, the file contents would be
 
     myspreedbox.dyndns-provider.org myspreedbox.dyndns-provider2.org
 
-Now the certificates can be generated using `letsencrypt.sh`. Please note that
+Now the certificates can be generated using `dehydrated`. Please note that
 executing the command for the first time can take a couple of seconds while the
 private keys are generated.
 
-    $ sudo letsencrypt.sh --cron
-    # INFO: Using main config file /etc/letsencrypt.sh/config.sh
-    # INFO: Using additional config file /etc/letsencrypt.sh/conf.d/empty.sh
+    $ sudo dehydrated --cron
+    # INFO: Using main config file /etc/dehydrated/config
+    # INFO: Using additional config file /etc/dehydrated/conf.d/00_hook-setup.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/01_well-known.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/02_libressl.sh
     + Generating account key...
     + Registering account key with letsencrypt...
     Processing myspreedbox.dyndns-provider.org
@@ -60,4 +62,4 @@ fully valid SSL certificate without any browser security warning.
 ## Update Certificate
 The certificate is self updating every 30 days but there are times when you may want to force the update of the certificate such as where you change the domain name of the Spreedbox.  You can use `--force` in the command line to force an update to be performed immediately:
 
-    $ sudo letsencrypt.sh --force --cron
+    $ sudo dehydrated --force --cron
