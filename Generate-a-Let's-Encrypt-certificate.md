@@ -24,24 +24,54 @@ hostname of `myspreedbox.dyndns-provider2.org`, the file contents would be
 
     myspreedbox.dyndns-provider.org myspreedbox.dyndns-provider2.org
 
-Now the certificates can be generated using `dehydrated`. Please note that
-executing the command for the first time can take a couple of seconds while the
-private keys are generated.
+Now the certificates can be generated using `dehydrated`. Please note that when
+executing the command for the first time, you will have to register an account first.
 
     $ sudo dehydrated --cron
     # INFO: Using main config file /etc/dehydrated/config
     # INFO: Using additional config file /etc/dehydrated/conf.d/00_hook-setup.sh
     # INFO: Using additional config file /etc/dehydrated/conf.d/01_well-known.sh
     # INFO: Using additional config file /etc/dehydrated/conf.d/02_libressl.sh
+
+    To use dehydrated with this certificate authority you have to agree to their terms of service which you can find here: https://letsencrypt.org/documents/LE-SA-v1.2-November-15-2017.pdf
+
+    To accept these terms of service run `/usr/bin/dehydrated --register --accept-terms`.
+
+After reading and agreeing to the terms of service printed in the message by dehydrated,
+you can register the account. This will take a couple of seconds while the private keys
+are generated.
+
+    $ sudo /usr/bin/dehydrated --register --accept-terms
+    # INFO: Using main config file /etc/dehydrated/config
+    # INFO: Using additional config file /etc/dehydrated/conf.d/00_hook-setup.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/01_well-known.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/02_libressl.sh
     + Generating account key...
-    + Registering account key with letsencrypt...
+    + Registering account key with ACME server...
+    + Fetching account ID...
+    + Done!
+
+Now you are ready to generate the certificates.
+
+    $ sudo dehydrated --cron
+    # INFO: Using main config file /etc/dehydrated/config
+    # INFO: Using additional config file /etc/dehydrated/conf.d/00_hook-setup.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/01_well-known.sh
+    # INFO: Using additional config file /etc/dehydrated/conf.d/02_libressl.sh
+     + Creating chain cache directory /var/lib/dehydrated/chains
     Processing myspreedbox.dyndns-provider.org
+     + Creating new directory /var/lib/dehydrated/certs/myspreedbox.dyndns-provider.org ...
      + Signing domains...
      + Generating private key...
      + Generating signing request...
-     + Requesting challenge for myspreedbox.dyndns-provider.org...
+     + Requesting new certificate order from CA...
+     + Received 1 authorizations URLs from the CA
+     + Handling authorization for myspreedbox.dyndns-provider.org
+     + 1 pending challenge(s)
+     + Deploying challenge tokens...
      + Responding to challenge for myspreedbox.dyndns-provider.org...
      + Challenge is valid!
+     + Cleaning challenge tokens...
      + Requesting certificate...
      + Checking certificate...
      + Done!
